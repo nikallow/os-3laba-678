@@ -1,0 +1,7 @@
+/build/
+/cmake-build-*/
+/report/*.aux
+/report/*.log
+/report/*.out
+/report/*.lol
+.idea/

@@ -1,0 +1,42 @@
+pingall
+create 9
+create 7
+create 12
+create 1
+create 10
+create 20
+create 3
+create 11
+pingall
+create 9
+exec 999 time
+exec 10 reset
+remove 999
+exec 10 time
+exec 10 start
+exec 12 time
+exec 10 time
+exec 10 start
+exec 7 start
+exec 10 time
+exec 7 time
+exec 10 stop
+exec 7 stop
+exec 10 time
+exec 7 time
+exec 12 time
+exec 10 start
+exec 10 stop
+exec 10 time
+remove 11
+pingall
+remove 1
+pingall
+remove 9
+pingall
+exec 10 time
+exec 7 time
+exec 3 time
+exec 20 time
+exec 12 time
+pingall
